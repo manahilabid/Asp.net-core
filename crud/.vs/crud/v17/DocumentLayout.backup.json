@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|c:\\users\\teacher\\documents\\asp.net\\crud\\crud\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|solutionrelative:crud\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|c:\\users\\teacher\\documents\\asp.net\\crud\\crud\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|solutionrelative:crud\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|c:\\users\\teacher\\documents\\asp.net\\crud\\crud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|solutionrelative:crud\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|c:\\users\\teacher\\documents\\asp.net\\crud\\crud\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|solutionrelative:crud\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|c:\\users\\teacher\\documents\\asp.net\\crud\\crud\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{E5739071-E995-40CA-B894-B6D27E15CE0F}|crud\\crud.csproj|solutionrelative:crud\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "crud\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "crud\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T13:30:27.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "crud\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "crud\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T12:30:14.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Web.config",
+              "RelativeDocumentMoniker": "crud\\Web.config",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Web.config",
+              "RelativeToolTip": "crud\\Web.config",
+              "ViewState": "AgIAAC4AAAAAAAAAAAASwDsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-22T12:24:22.277Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "student.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Models\\student.cs",
+              "RelativeDocumentMoniker": "crud\\Models\\student.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Models\\student.cs",
+              "RelativeToolTip": "crud\\Models\\student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:22:55.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "crud\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\crud\\crud\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "crud\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-22T12:18:41.279Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

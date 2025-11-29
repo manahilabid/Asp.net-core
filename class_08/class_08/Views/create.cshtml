@@ -1,0 +1,31 @@
+﻿@model class_08.Models.student
+
+@{
+    ViewBag.Title = "create";
+}
+
+<h2>create</h2>
+
+
+@using (Html.BeginForm("create","Student",FormMethod.Post))
+{
+
+    @Html.LabelFor(m => m.Name)
+    @Html.TextBoxFor(m => m.Name, null, new
+   {@class = "from-controll" })
+    @Html.LabelFor(m => m.age)
+    @Html.TextBoxFor(m => m.age, null, new
+{ @class = "from-controll" })
+    @Html.LabelFor(m => m.address)
+    @Html.TextBoxFor(m => m.address, null, new 
+{ @class = "from-controll" })
+    <button btn btn-dark>save</button>
+}
+
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

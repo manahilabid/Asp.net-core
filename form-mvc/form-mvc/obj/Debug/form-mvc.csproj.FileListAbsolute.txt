@@ -1,0 +1,2 @@
+C:\Users\Teacher\Documents\asp.net\form-mvc\form-mvc\obj\Debug\form-mvc.csproj.AssemblyReference.cache
+C:\Users\Teacher\Documents\asp.net\form-mvc\form-mvc\obj\Debug\form-mvc.csproj.CoreCompileInputs.cache

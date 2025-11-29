@@ -1,0 +1,19 @@
+﻿@{
+    ViewBag.Title = "Home Page";
+}
+
+@{ 
+    string name = "aptech";
+    string center = "Aptech learning surjani";
+    int phone = 4567890;
+    var numbers = new string[] { "ahmed", "hassan" ,"farwa" ,"gul-e-zara"};
+}
+
+<h1>Name : @name</h1>
+<p>center:@center , @phone </p>
+<ul>
+    @foreach (var n in numbers)
+            {
+                <li>@n</li>
+            }
+</ul>

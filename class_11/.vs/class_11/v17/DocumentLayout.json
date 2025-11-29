@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|c:\\users\\teacher\\documents\\asp.net\\class_11\\class_11\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|solutionrelative:class_11\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|c:\\users\\teacher\\documents\\asp.net\\class_11\\class_11\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|solutionrelative:class_11\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|c:\\users\\teacher\\documents\\asp.net\\class_11\\class_11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0A2E675-C7F1-4FA4-B50B-379B7DDE7812}|class_11\\class_11.csproj|solutionrelative:class_11\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Program.cs",
+              "RelativeDocumentMoniker": "class_11\\Program.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Program.cs",
+              "RelativeToolTip": "class_11\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T13:06:35.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "class_11\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "class_11\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-29T12:58:02.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "class_11\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\class_11\\class_11\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "class_11\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-29T12:49:06.244Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

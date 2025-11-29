@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teacher\\Documents\\asp.net\\class_09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF317F4-368F-4230-AA8C-9939BA4AFD03}|class_09\\class_09.csproj|c:\\users\\teacher\\documents\\asp.net\\class_09\\class_09\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1FF317F4-368F-4230-AA8C-9939BA4AFD03}|class_09\\class_09.csproj|solutionrelative:class_09\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1FF317F4-368F-4230-AA8C-9939BA4AFD03}|class_09\\class_09.csproj|c:\\users\\teacher\\documents\\asp.net\\class_09\\class_09\\models\\std.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{1FF317F4-368F-4230-AA8C-9939BA4AFD03}|class_09\\class_09.csproj|solutionrelative:class_09\\models\\std.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "studentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\class_09\\class_09\\Controllers\\studentsController.cs",
+              "RelativeDocumentMoniker": "class_09\\Controllers\\studentsController.cs",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\class_09\\class_09\\Controllers\\studentsController.cs",
+              "RelativeToolTip": "class_09\\Controllers\\studentsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T13:02:32.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "std.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Teacher\\Documents\\asp.net\\class_09\\class_09\\Models\\std.edmx",
+              "RelativeDocumentMoniker": "class_09\\Models\\std.edmx",
+              "ToolTip": "C:\\Users\\Teacher\\Documents\\asp.net\\class_09\\class_09\\Models\\std.edmx [Diagram1]",
+              "RelativeToolTip": "class_09\\Models\\std.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-25T13:00:53.188Z",
+              "EditorCaption": " [Diagram1]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

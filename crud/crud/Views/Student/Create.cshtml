@@ -1,0 +1,30 @@
+﻿@model crud.Models.student
+
+@{
+    ViewBag.Title = "Create";
+}
+
+<h2>Create</h2>
+
+
+@using (Html.BeginForm("Create", "Student", FormMethod.Post))
+{
+    @Html.LabelFor(m => m.Name)
+    @Html.TextBoxFor(m => m.Name, null, new { @class = "form-control" })
+    @Html.LabelFor(m => m.Age)
+    @Html.TextBoxFor(m => m.Age, null, new { @class = "form-control" })
+    @Html.LabelFor(m => m.stdAddress)
+    @Html.TextBoxFor(m => m.stdAddress, null, new { @class = "form-control" })
+    <button class="btn btn-dark">save</button>
+}
+@if (ViewBag.error != null)
+{
+    <div class="alert alert-danger">@ViewBag.error</div>
+}
+<div>
+    @Html.ActionLink("Back to List", "Index")
+</div>
+
+@section Scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+}

@@ -1,0 +1,20 @@
+﻿
+
+<main>
+    @model from_mvc.Models.student
+    @{
+    ViewBag.Title = "Home Page";
+    }
+    @if(model != null)
+    {
+    <ul>
+        <li>Id: @Model.Id</li>
+        <li>Id: @Model.Name</li>
+        <li>Id: @Model.Age</li>
+        <li>Id: @Model.address</li>
+    </ul>
+    }
+    else{
+    <p>no data found</p>
+    }
+</main>
